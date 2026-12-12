@@ -53,7 +53,7 @@ public class DashScript : BaseAbilityScript
             yield return new WaitForSeconds(0.05f);
             
             Physics2D.IgnoreLayerCollision(LayerMask.NameToLayer("PlayerCharacter"), LayerMask.NameToLayer("Enemy"), false);  
-            playerRef.rb.velocity = new();
+            playerRef.rb.linearVelocity = new();
             yield return new WaitForSeconds(0.1f);
             dashHitbox.SetActive(false);
             yield return new WaitForSeconds(0.15f);

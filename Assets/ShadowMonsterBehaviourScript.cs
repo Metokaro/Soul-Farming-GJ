@@ -54,7 +54,7 @@ public class ShadowMonsterBehaviourScript : BaseAIBehaviour, IMoveAnimation
          aiPathfinder.enabled = false;
         rb.AddForce(directionOrigin.right * dashSpeed, ForceMode2D.Impulse);
         dashHitbox.SetActive(true);
-        yield return new WaitForSeconds(0.51f);rb.velocity = Vector2.zero;
+        yield return new WaitForSeconds(0.51f);rb.linearVelocity = Vector2.zero;
         dashHitbox.SetActive(false);
         aiPathfinder.enabled = true;
         

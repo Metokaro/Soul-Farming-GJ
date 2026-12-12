@@ -12,7 +12,7 @@ public class NailProjectileScript : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         transform.rotation = parentScript.playerRef.directionOrigin.rotation;
-        rb.velocity = parentScript.projectileOrigin.transform.right * 10;
+        rb.linearVelocity = parentScript.projectileOrigin.transform.right * 10;
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {

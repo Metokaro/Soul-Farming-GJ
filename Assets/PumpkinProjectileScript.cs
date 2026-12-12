@@ -11,7 +11,7 @@ public class PumpkinProjectileScript : MonoBehaviour
     public void OnProjectileSpawn()
     {
         rb = GetComponent<Rigidbody2D>();
-        rb.velocity = parentScript.projectileOrigin.transform.right * 7;
+        rb.linearVelocity = parentScript.projectileOrigin.transform.right * 7;
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {

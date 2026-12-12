@@ -47,7 +47,7 @@ public class PlayerController : MonoBehaviour
         moveDeltaY = (int)Input.GetAxisRaw("Vertical");
         Vector2 moveDelta = new(moveDeltaX , moveDeltaY );
         
-        rb.velocity = moveDelta.normalized * moveSpeed;
+        rb.linearVelocity = moveDelta.normalized * moveSpeed;
     }
 
     void SetAnimations(Vector3 mousePos)
